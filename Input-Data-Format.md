@@ -1,9 +1,9 @@
 # ZIP archive file
 The file that contains 10-20 btach files (see their format below) zipped
-**Filename format**: `archive-<YYYY-MM-DD>.zip`
+**Filename format**: `batch_archive_daily-<YYYY-MM-DD>.zip`
 
 # XML batch file
-**Filename format**: `file-<YYYY-MM-DD>.XML`
+**Filename format**: `batch-<YYYY-MM-DD>.XML`
 
 **Contents format**:
 
