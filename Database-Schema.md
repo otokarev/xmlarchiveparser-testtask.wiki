@@ -39,3 +39,12 @@ Deleting `item`:
 DELETE FROM my_app_test.items_by_item_id WHERE itemId = 12345 AND id = eb728df0-a4c3-11e6-800a-8b086679b245;
 DELETE FROM my_app_test.items WHERE id = eb728df0-a4c3-11e6-800a-8b086679b245;
 ```
+
+Retrieve `items` by `itemId`:
+* first of all retrieve `id` from `items_by_item_id` table
+* retrieve `item` from `items` table by this `id`
+
+```sql
+SELECT * FROM my_app_test.items_by_item_id WHERE itemId = 7;
+SELECT * FROM my_app_test.items WHERE id = ce3940b1-a4c5-11e6-9981-295bd97fb40f;
+```
