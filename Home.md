@@ -4,7 +4,12 @@
   * [x] Store `items`
   * [x] Retrieve `items` by external `itemId`
 * [ ] Test data
-  * [ ] XML `items'` batch generator
+  * XML `items'` batch generator
+    * Extra models for test data
+      * [ ] Batch
+      * [x] ItemBase
+      * [x] ItemUpdate
+  * [ ] XML converter
   * [ ] ZIP-archieves of batches generator
 * [ ] ZIP-archieves parser
 * [ ] Elasticsearch connector module
