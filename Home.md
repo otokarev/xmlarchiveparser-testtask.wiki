@@ -13,7 +13,9 @@
   * [ ] ZIP-archieves of batches generator
 * [ ] ZIP-archieves parser
 * [ ] Elasticsearch connector module
-* [ ] Overall data acquisition pipleline 
+* [ ] Overall data acquisition pipleline
+* Refactoring:
+  * [ ] Make all services works through Akka Streams
 
 # Pages
 [[Project Description|Project Description]]
