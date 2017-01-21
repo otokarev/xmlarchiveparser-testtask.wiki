@@ -3,19 +3,20 @@
 * [x] A library to handle data in the cluster
   * [x] Store `items`
   * [x] Retrieve `items` by external `itemId`
-* [ ] Test data
+* [x] Test data
   * XML `items'` batch generator
     * Extra models for test data
-      * [ ] Batch
+      * [x] Batch
       * [x] ItemBase
       * [x] ItemUpdate
-  * [ ] XML converter
-  * [ ] ZIP-archieves of batches generator
+  * [x] XML converter
+  * [x] ZIP-archieves of batches generator
 * [ ] ZIP-archieves parser
 * [ ] Elasticsearch connector module
 * [ ] Overall data acquisition pipleline
 * Refactoring:
   * [ ] Make all services works through Akka Streams
+    * [ ] Test plan: What to achieve?
 
 # Pages
 [[Project Description|Project Description]]
